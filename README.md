@@ -18,7 +18,7 @@ Completed Tata iQ's **GenAI Powered Data Analytics Job Simulation**, where I wor
 
 ## What I Accomplished
 
-### 📊 Exploratory Data Analysis (EDA)
+###  Exploratory Data Analysis (EDA)
 
 - Assessed dataset quality using GenAI-assisted analysis.
 - Identified missing values, inconsistencies, and potential risk indicators.
