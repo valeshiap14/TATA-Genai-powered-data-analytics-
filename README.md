@@ -24,19 +24,19 @@ Completed Tata iQ's **GenAI Powered Data Analytics Job Simulation**, where I wor
 - Identified missing values, inconsistencies, and potential risk indicators.
 - Structured insights to support predictive modeling.
 
-### 🤖 Predictive Modeling
+### Predictive Modeling
 
 - Designed a no-code predictive framework for customer delinquency risk.
 - Defined model inputs, outputs, evaluation metrics, and business logic.
 - Used GenAI to support model design and explainability.
 
-### 💡 AI-Driven Collections Strategy
+### AI-Driven Collections Strategy
 
 - Designed an AI-powered collections workflow using agentic AI.
 - Recommended intelligent customer segmentation and automated interventions.
 - Proposed scalable implementation strategies for enterprise adoption.
 
-### ⚖️ Responsible AI
+### Responsible AI
 
 Integrated responsible AI principles throughout the solution, including:
 
